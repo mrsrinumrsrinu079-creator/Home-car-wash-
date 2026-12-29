@@ -14,7 +14,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-
+        with:
+          ref: main
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
